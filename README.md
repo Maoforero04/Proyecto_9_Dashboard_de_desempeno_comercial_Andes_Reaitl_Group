@@ -30,7 +30,8 @@ Este proyecto es un archivo de Power BI y no un notebook, así que no se ejecuta
 2. Descarga el archivo `.pbix` de este repositorio.
 3. Ábrelo con Power BI Desktop.
 
-También puedes ver el dashboard sin instalar nada en el PDF incluido en la carpeta de Google Drive: [pega aquí el enlace].
+También puedes ver el dashboard sin instalar nada en el PDF incluido en la carpeta de Google Drive: 
+[Ver carpeta en Google Drive](https://drive.google.com/drive/folders/1-bS7f_o5IE07lHTL07Mhjw34o3xaSZn_?usp=sharing)
 
 ### 🔁 Guía de reproducción
 1. Abre Power BI Desktop y ve a **Home → Get data → Excel workbook**, y selecciona `Andes_Retail_Group_2024_2025.xlsx`.
