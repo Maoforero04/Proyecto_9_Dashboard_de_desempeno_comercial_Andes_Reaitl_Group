@@ -1,4 +1,4 @@
-# Andes Retail Group: Dashboard de ingresos 2024 vs 2025
+## Dashboard interactivo de ingresos 2024 vs 2025
 
 Dashboard interactivo en Power BI para analizar la evolución de los ingresos de Andes Retail Group en Colombia, Perú y Chile, y ubicar dónde y por qué cambiaron entre 2024 y 2025.
 
@@ -32,7 +32,7 @@ Este proyecto es un archivo de Power BI y no un notebook, así que no se ejecuta
 
 También puedes ver el dashboard sin instalar nada en el PDF incluido en la carpeta de Google Drive: [pega aquí el enlace].
 
-## 🔁 Guía de reproducción
+### 🔁 Guía de reproducción
 1. Abre Power BI Desktop y ve a **Home → Get data → Excel workbook**, y selecciona `Andes_Retail_Group_2024_2025.xlsx`.
 2. Haz clic en **Transform data** y verifica los tipos de datos.
 3. Configura `Fecha_Pedido` con **Change type → Using locale** (Español).
@@ -41,4 +41,5 @@ También puedes ver el dashboard sin instalar nada en el PDF incluido en la carp
 6. Haz clic en **Close & apply** y construye las dos páginas (**Overview** y **Detalle**) con los visuales descritos en las etapas.
 7. Configura los segmentadores y las interacciones con **Edit interactions**.
 
-### ⚠️ **Nota:** si abres el `.pbix` desde otra carpeta o computador y los datos no cargan, actualiza la ruta del Excel en **Home → Transform data → Data source settings**.
+### ⚠️ **Nota:** 
+Si abres el `.pbix` desde otra carpeta o computador y los datos no cargan, actualiza la ruta del Excel en **Home → Transform data → Data source settings**.
